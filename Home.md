@@ -2,7 +2,7 @@
 
 **COM5013 Algorithms & Data Structures - CW1 Project
 
-MetroFlow is an object-oriented Python application that models train-station data using custom data structures and processes that data with explicit algorithms. It is designed around the assessment requirement to compare Big O performance, justify contextual choices, implement the chosen structures/algorithms, test them rigorously, document development in GitHub and explain the project in an in-class demonstration.
+MetroFlow is an object-oriented Python application that models train-station data using custom data structures and processes that data with explicit algorithms. It is designed around the assessment requirement to compare Big O performance,  justify contextual choices, implement the chosen structures/algorithms, test them rigorously, document development in GitHub and explain the project in an in-class demonstration.
 
 > **Data note:** the included station names are real London locations, but the route weights, Demo Express and timetable events are synthetic teaching data. They are not official TfL timetable information.
 
